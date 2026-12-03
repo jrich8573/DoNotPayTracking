@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T06:39:27.092Z",
-  "asOf": "2026-12-02",
+  "generatedAt": "2026-12-03T11:04:25.642Z",
+  "asOf": "2026-12-03",
   "source": {
     "api": "https://www.federalregister.gov/api/v1/documents.json",
     "terms": [
@@ -13,8 +13,8 @@
   },
   "totals": {
     "agencies": 41,
-    "filings": 128,
-    "uniqueNotices": 126
+    "filings": 129,
+    "uniqueNotices": 127
   },
   "agencies": [
     {
@@ -1201,6 +1201,17 @@
       ],
       "filings": [
         {
+          "frDoc": "2026-24516",
+          "frCitation": "91 FR 77863",
+          "pubDate": "2026-12-03",
+          "effectiveDate": null,
+          "commentsCloseOn": "2027-01-04",
+          "title": "Privacy Act of 1974; System of Records",
+          "action": "Notice of a new system of records.",
+          "kind": "New SORN",
+          "frUrl": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records"
+        },
+        {
           "frDoc": "2026-20042",
           "frCitation": "91 FR 61855",
           "pubDate": "2026-09-30",
@@ -1322,19 +1333,19 @@
           "frUrl": "https://www.federalregister.gov/documents/2025/04/01/2025-05555/privacy-act-of-1974-matching-program"
         }
       ],
-      "filingCount": 11,
+      "filingCount": 12,
       "latest": {
-        "frDoc": "2026-20042",
-        "frCitation": "91 FR 61855",
-        "pubDate": "2026-09-30",
+        "frDoc": "2026-24516",
+        "frCitation": "91 FR 77863",
+        "pubDate": "2026-12-03",
         "effectiveDate": null,
-        "commentsCloseOn": "2026-10-30",
+        "commentsCloseOn": "2027-01-04",
         "title": "Privacy Act of 1974; System of Records",
-        "action": "Notice of a modified system of records.",
-        "kind": "SORN Modification",
-        "frUrl": "https://www.federalregister.gov/documents/2026/09/30/2026-20042/privacy-act-of-1974-system-of-records"
+        "action": "Notice of a new system of records.",
+        "kind": "New SORN",
+        "frUrl": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records"
       },
-      "status": "Effective"
+      "status": "Comment Period"
     },
     {
       "slug": "interior-department",
