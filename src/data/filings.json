@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-03T11:04:25.642Z",
-  "asOf": "2026-12-03",
+  "generatedAt": "2026-12-04T10:29:27.884Z",
+  "asOf": "2026-12-04",
   "source": {
     "api": "https://www.federalregister.gov/api/v1/documents.json",
     "terms": [
@@ -13,8 +13,8 @@
   },
   "totals": {
     "agencies": 41,
-    "filings": 129,
-    "uniqueNotices": 127
+    "filings": 130,
+    "uniqueNotices": 128
   },
   "agencies": [
     {
@@ -1201,6 +1201,17 @@
       ],
       "filings": [
         {
+          "frDoc": "2026-24597",
+          "frCitation": "91 FR 79716",
+          "pubDate": "2026-12-04",
+          "effectiveDate": null,
+          "commentsCloseOn": "2027-01-04",
+          "title": "Privacy Act of 1974; System of Records",
+          "action": "Notice of a modified system of records.",
+          "kind": "SORN Modification",
+          "frUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24597/privacy-act-of-1974-system-of-records"
+        },
+        {
           "frDoc": "2026-24516",
           "frCitation": "91 FR 77863",
           "pubDate": "2026-12-03",
@@ -1333,17 +1344,17 @@
           "frUrl": "https://www.federalregister.gov/documents/2025/04/01/2025-05555/privacy-act-of-1974-matching-program"
         }
       ],
-      "filingCount": 12,
+      "filingCount": 13,
       "latest": {
-        "frDoc": "2026-24516",
-        "frCitation": "91 FR 77863",
-        "pubDate": "2026-12-03",
+        "frDoc": "2026-24597",
+        "frCitation": "91 FR 79716",
+        "pubDate": "2026-12-04",
         "effectiveDate": null,
         "commentsCloseOn": "2027-01-04",
         "title": "Privacy Act of 1974; System of Records",
-        "action": "Notice of a new system of records.",
-        "kind": "New SORN",
-        "frUrl": "https://www.federalregister.gov/documents/2026/12/03/2026-24516/privacy-act-of-1974-system-of-records"
+        "action": "Notice of a modified system of records.",
+        "kind": "SORN Modification",
+        "frUrl": "https://www.federalregister.gov/documents/2026/12/04/2026-24597/privacy-act-of-1974-system-of-records"
       },
       "status": "Comment Period"
     },
