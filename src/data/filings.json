@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:57:22.338Z",
+  "generatedAt": "2026-12-08T21:12:54.372Z",
   "asOf": "2026-12-08",
   "source": {
     "api": "https://www.federalregister.gov/api/v1/documents.json",
@@ -13,8 +13,8 @@
   },
   "totals": {
     "agencies": 41,
-    "filings": 130,
-    "uniqueNotices": 128
+    "filings": 131,
+    "uniqueNotices": 129
   },
   "agencies": [
     {
@@ -343,6 +343,17 @@
       "sorns": [],
       "filings": [
         {
+          "frDoc": "2026-24869",
+          "frCitation": "91 FR 80170",
+          "pubDate": "2026-12-08",
+          "effectiveDate": null,
+          "commentsCloseOn": "2027-01-07",
+          "title": "Privacy Act of 1974; System of Records",
+          "action": "Notice of proposed modification to two System of Records Notices.",
+          "kind": "SORN Modification",
+          "frUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24869/privacy-act-of-1974-system-of-records"
+        },
+        {
           "frDoc": "2026-20952",
           "frCitation": "91 FR 65185",
           "pubDate": "2026-10-14",
@@ -464,17 +475,17 @@
           "frUrl": "https://www.federalregister.gov/documents/2025/11/26/2025-21170/privacy-act-of-1974-system-of-records"
         }
       ],
-      "filingCount": 11,
+      "filingCount": 12,
       "latest": {
-        "frDoc": "2026-20952",
-        "frCitation": "91 FR 65185",
-        "pubDate": "2026-10-14",
+        "frDoc": "2026-24869",
+        "frCitation": "91 FR 80170",
+        "pubDate": "2026-12-08",
         "effectiveDate": null,
-        "commentsCloseOn": "2026-11-13",
-        "title": "Privacy Act of 1974; Matching Program",
-        "action": "Notice of a new matching program.",
-        "kind": "Matching Program",
-        "frUrl": "https://www.federalregister.gov/documents/2026/10/14/2026-20952/privacy-act-of-1974-matching-program"
+        "commentsCloseOn": "2027-01-07",
+        "title": "Privacy Act of 1974; System of Records",
+        "action": "Notice of proposed modification to two System of Records Notices.",
+        "kind": "SORN Modification",
+        "frUrl": "https://www.federalregister.gov/documents/2026/12/08/2026-24869/privacy-act-of-1974-system-of-records"
       },
       "status": "Comment Period"
     },
