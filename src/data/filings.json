@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:40:15.364Z",
+  "generatedAt": "2026-12-17T15:40:14.448Z",
   "asOf": "2026-12-17",
   "source": {
     "api": "https://www.federalregister.gov/api/v1/documents.json",
@@ -12,9 +12,9 @@
     "since": "2025-01-01"
   },
   "totals": {
-    "agencies": 41,
-    "filings": 131,
-    "uniqueNotices": 129
+    "agencies": 42,
+    "filings": 132,
+    "uniqueNotices": 130
   },
   "agencies": [
     {
@@ -297,6 +297,41 @@
         "frUrl": "https://www.federalregister.gov/documents/2026/05/20/2026-10113/privacy-act-of-1974-system-of-records"
       },
       "status": "Effective"
+    },
+    {
+      "slug": "corporation-for-national-and-community-service",
+      "agency": "Corporation for National and Community Service",
+      "abbr": "CORP/CNCS",
+      "type": "Independent",
+      "curated": false,
+      "notes": null,
+      "sorns": [],
+      "filings": [
+        {
+          "frDoc": "2026-25705",
+          "frCitation": "91 FR 83236",
+          "pubDate": "2026-12-17",
+          "effectiveDate": "2027-01-19",
+          "commentsCloseOn": "2027-01-19",
+          "title": "Privacy Act of 1974: System of Records",
+          "action": "A New System of Records.",
+          "kind": "New SORN",
+          "frUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25705/privacy-act-of-1974-system-of-records"
+        }
+      ],
+      "filingCount": 1,
+      "latest": {
+        "frDoc": "2026-25705",
+        "frCitation": "91 FR 83236",
+        "pubDate": "2026-12-17",
+        "effectiveDate": "2027-01-19",
+        "commentsCloseOn": "2027-01-19",
+        "title": "Privacy Act of 1974: System of Records",
+        "action": "A New System of Records.",
+        "kind": "New SORN",
+        "frUrl": "https://www.federalregister.gov/documents/2026/12/17/2026-25705/privacy-act-of-1974-system-of-records"
+      },
+      "status": "Comment Period"
     },
     {
       "slug": "council-of-the-inspectors-general-on-integrity-and-efficiency",
