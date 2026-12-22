@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:30:48.654Z",
+  "generatedAt": "2026-12-22T16:31:59.669Z",
   "asOf": "2026-12-22",
   "source": {
     "api": "https://www.federalregister.gov/api/v1/documents.json",
@@ -13,8 +13,8 @@
   },
   "totals": {
     "agencies": 42,
-    "filings": 132,
-    "uniqueNotices": 130
+    "filings": 133,
+    "uniqueNotices": 131
   },
   "agencies": [
     {
@@ -2327,6 +2327,17 @@
       "sorns": [],
       "filings": [
         {
+          "frDoc": "2026-26033",
+          "frCitation": "91 FR 84970",
+          "pubDate": "2026-12-22",
+          "effectiveDate": null,
+          "commentsCloseOn": "2027-01-06",
+          "title": "Designation of Sayari Dataset Into Do Not Pay Working System",
+          "action": "Notice of proposed designation.",
+          "kind": "SORN Modification",
+          "frUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26033/designation-of-sayari-dataset-into-do-not-pay-working-system"
+        },
+        {
           "frDoc": "2026-16800",
           "frCitation": "91 FR 53483",
           "pubDate": "2026-08-18",
@@ -2393,19 +2404,19 @@
           "frUrl": "https://www.federalregister.gov/documents/2025/09/10/2025-17382/waiver-of-computer-matching-agreements-for-do-not-pay"
         }
       ],
-      "filingCount": 6,
+      "filingCount": 7,
       "latest": {
-        "frDoc": "2026-16800",
-        "frCitation": "91 FR 53483",
-        "pubDate": "2026-08-18",
+        "frDoc": "2026-26033",
+        "frCitation": "91 FR 84970",
+        "pubDate": "2026-12-22",
         "effectiveDate": null,
-        "commentsCloseOn": null,
-        "title": "Designation of Databases to the Do Not Pay Working System",
-        "action": "Notice of designation.",
+        "commentsCloseOn": "2027-01-06",
+        "title": "Designation of Sayari Dataset Into Do Not Pay Working System",
+        "action": "Notice of proposed designation.",
         "kind": "SORN Modification",
-        "frUrl": "https://www.federalregister.gov/documents/2026/08/18/2026-16800/designation-of-databases-to-the-do-not-pay-working-system"
+        "frUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26033/designation-of-sayari-dataset-into-do-not-pay-working-system"
       },
-      "status": "Effective"
+      "status": "Comment Period"
     },
     {
       "slug": "u-s-international-development-finance-corporation",
